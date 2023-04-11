@@ -1,2 +1,2 @@
 # Studieteknik 
-### [Se målpind](https://github.com/marKtfg/Studieteknik/wiki#se-m%C3%A5lpind)
+### [Se målpind](https://github.com/marKtfg/Studieteknik/wiki/M%C3%A5lpind)
