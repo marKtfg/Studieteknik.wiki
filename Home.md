@@ -1,1 +1,1 @@
-Min wiki side til github.
+# Studieteknik
