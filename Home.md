@@ -4,3 +4,4 @@
 
 
 * [Italics and bold](https://github.com/marKtfg/Studieteknik/wiki/Italics-and-bold)
+* [Headers](https://github.com/marKtfg/Studieteknik/wiki/Headers)
