@@ -1,3 +1,6 @@
 # Studieteknik 
 ### [Se målpind](https://github.com/marKtfg/Studieteknik/wiki/M%C3%A5lpind)
 ### Markdown: [Tutorial](https://www.markdowntutorial.com/)
+
+
+* [Italics and bold](https://github.com/marKtfg/Studieteknik/wiki/Italics-and-bold)
