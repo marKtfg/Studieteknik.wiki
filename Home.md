@@ -12,7 +12,11 @@
 * [Paragraphs](https://github.com/marKtfg/Studieteknik/wiki/Paragraphs)
 
 Softwareudviklingsmodel:
-* [Besvar her](https://github.com/marKtfg/Studieteknik/wiki/Besvar-her)
+* Besvar her
+
+1. Vandfaldsmetoden
+2. Agile
+3. Agile
 
 User story for søgemaskinen for H1 forløb:
 * Besvar her
