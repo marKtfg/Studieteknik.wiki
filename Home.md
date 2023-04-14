@@ -14,9 +14,5 @@
 Softwareudviklingsmodel:
 * Besvar her
 
-1. Vandfaldsmetoden
-2. Agile
-3. Agile
-
 User story for søgemaskinen for H1 forløb:
 * Besvar her
