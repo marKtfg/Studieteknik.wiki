@@ -15,4 +15,4 @@ Softwareudviklingsmodel:
 * [Besvar her](https://github.com/marKtfg/Studieteknik/wiki/Softwareudviklingsmodel)
 
 User story for søgemaskinen for H1 forløb:
-* Besvar her
+* [Besvar her](https://github.com/marKtfg/Studieteknik/wiki/User-story)
