@@ -12,4 +12,4 @@
 * [Paragraphs](https://github.com/marKtfg/Studieteknik/wiki/Paragraphs)
 
 Softwareudviklingsmodel:
-[* Besvar her](https://github.com/marKtfg/Studieteknik/wiki/Besvar-her)
+* [Besvar her](https://github.com/marKtfg/Studieteknik/wiki/Besvar-her)
