@@ -14,5 +14,5 @@
 Softwareudviklingsmodel:
 * [Besvar her](https://github.com/marKtfg/Studieteknik/wiki/Besvar-her)
 
-User story for søgemaskinen for H1 forløb
+User story for søgemaskinen for H1 forløb:
 * Besvar her
