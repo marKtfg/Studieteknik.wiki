@@ -10,3 +10,5 @@
 * [Blockquotes](https://github.com/marKtfg/Studieteknik/wiki/Blockquotes)
 * [Lists](https://github.com/marKtfg/Studieteknik/wiki/Lists)
 * [Paragraphs](https://github.com/marKtfg/Studieteknik/wiki/Paragraphs)
+Softwareudviklingsmodel
+* Besvar her
