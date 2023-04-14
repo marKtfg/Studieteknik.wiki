@@ -11,5 +11,5 @@
 * [Lists](https://github.com/marKtfg/Studieteknik/wiki/Lists)
 * [Paragraphs](https://github.com/marKtfg/Studieteknik/wiki/Paragraphs)
 
-Softwareudviklingsmodel
+Softwareudviklingsmodel:
 * Besvar her
