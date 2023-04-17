@@ -16,3 +16,5 @@ Softwareudviklingsmodel:
 
 User story for søgemaskinen for H1 forløb:
 * [Besvar her](https://github.com/marKtfg/Studieteknik/wiki/User-story)
+
+[Use case](https://github.com/marKtfg/Studieteknik/wiki/Use-case)
